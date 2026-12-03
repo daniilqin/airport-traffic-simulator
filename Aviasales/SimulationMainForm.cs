@@ -422,7 +422,6 @@ namespace Aviasales
             ((System.ComponentModel.ISupportInitialize)(this.airRequestDataBindingSource)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
-
         }
 
         private void StartStopButton_Click(object sender, EventArgs e) // Метод переключает состояние таймера между запущенным и остановленным при каждом нажатии кнопки "Старт/стоп"
